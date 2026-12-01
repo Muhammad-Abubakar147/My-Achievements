@@ -96,3 +96,16 @@ This section includes international programs, exchange opportunities, academic c
 | `Program Title` | `Month Year` | `Organization Name` | Brief description of the program or experience. | [View Certificate](./International-Programs-and-Academic-Experiences/certificate.pdf) |
 
 ---
+
+## 🤝 Contact
+
+Thank you for visiting my achievement portfolio.
+
+- **GitHub:** [Muhammad-Abubakar147](https://github.com/Muhammad-Abubakar147)  
+- **LinkedIn:** [muhammadabubakar147](https://www.linkedin.com/in/muhammadabubakar147)  
+
+---
+
+<p align="center">
+  <em>Consistency, dedication, and continuous learning.</em>
+</p>
