@@ -44,3 +44,17 @@ My core interests include:
 - [🤝 Contact](#-contact)
 
 ---
+## 🎯 Repository Purpose
+
+This repository serves as a centralized and organized record of my achievements. It is intended to present my educational and professional development in a clear, professional, and accessible format.
+
+Each achievement may include:
+
+- Achievement or certificate title  
+- Date of completion or recognition  
+- Issuing organization or institution  
+- Short description  
+- Certificate or official result link  
+- Supporting files, where applicable  
+
+---
