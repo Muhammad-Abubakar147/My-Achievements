@@ -67,3 +67,32 @@ This section highlights participation and performance in programming contests, h
 | `Achievement Title` | `Month Year` | `Organization Name` | Brief description of the competition and result. | [View Certificate](./Competitions-and-Programming-Contests/certificate.pdf) |
 
 ---
+## 🎓 Certifications & Online Courses
+
+This section includes completed courses, professional certifications, workshops, and training programs.
+
+| Certification / Course | Date | Issuing Organization | Description | Certificate |
+|---|---:|---|---|---|
+| `Course or Certification Title` | `Month Year` | `Organization Name` | Brief description of the skills or topics covered. | [View Certificate](./Certifications-and-Online-Courses/certificate.pdf) |
+
+---
+
+## 💻 Programming & Technical Achievements
+
+This section documents technical accomplishments, including projects, coding milestones, technical challenges, and practical development work.
+
+| Achievement | Date | Related Skills | Description | Evidence / Link |
+|---|---:|---|---|---|
+| `Achievement Title` | `Month Year` | `Python, Machine Learning, Data Science` | Brief description of the achievement. | [View Details](./Programming-and-Technical-Achievements/) |
+
+---
+
+## 🌍 International Programs & Academic Experiences
+
+This section includes international programs, exchange opportunities, academic collaborations, conferences, and global learning experiences.
+
+| Program / Experience | Date | Organized By | Description | Certificate / Evidence |
+|---|---:|---|---|---|
+| `Program Title` | `Month Year` | `Organization Name` | Brief description of the program or experience. | [View Certificate](./International-Programs-and-Academic-Experiences/certificate.pdf) |
+
+---
