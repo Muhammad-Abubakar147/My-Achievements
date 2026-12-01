@@ -29,3 +29,18 @@ My core interests include:
 | LinkedIn | [muhammadabubakar147](https://www.linkedin.com/in/muhammadabubakar147) |
 
 ---
+## 📑 Table of Contents
+
+- [Repository Purpose](#repository-purpose)
+- [Repository Structure](#repository-structure)
+- [🏆 Competitions & Programming Contests](#-competitions--programming-contests)
+- [🎓 Certifications & Online Courses](#-certifications--online-courses)
+- [💻 Programming & Technical Achievements](#-programming--technical-achievements)
+- [🌍 International Programs & Academic Experiences](#-international-programs--academic-experiences)
+- [🥇 Awards & Recognitions](#-awards--recognitions)
+- [📚 Academic Achievements](#-academic-achievements)
+- [🚀 Other Milestones](#-other-milestones)
+- [📌 How to Add a New Achievement](#-how-to-add-a-new-achievement)
+- [🤝 Contact](#-contact)
+
+---
