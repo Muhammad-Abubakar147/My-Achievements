@@ -20,3 +20,12 @@ My core interests include:
 - Zoology & Research  
 
 ---
+
+## 🔗 Connect With Me
+
+| Platform | Profile |
+|---|---|
+| GitHub | [Muhammad-Abubakar147](https://github.com/Muhammad-Abubakar147) |
+| LinkedIn | [muhammadabubakar147](https://www.linkedin.com/in/muhammadabubakar147) |
+
+---
