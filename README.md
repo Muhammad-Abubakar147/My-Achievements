@@ -58,3 +58,12 @@ Each achievement may include:
 - Supporting files, where applicable  
 
 ---
+## 🏆 Competitions & Programming Contests
+
+This section highlights participation and performance in programming contests, hackathons, olympiads, and competitive events.
+
+| Achievement | Date | Organized By | Description | Certificate / Result |
+|---|---:|---|---|---|
+| `Achievement Title` | `Month Year` | `Organization Name` | Brief description of the competition and result. | [View Certificate](./Competitions-and-Programming-Contests/certificate.pdf) |
+
+---
