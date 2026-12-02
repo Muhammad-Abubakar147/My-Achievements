@@ -64,7 +64,7 @@ This section highlights participation and performance in programming contests, h
 
 | Achievement | Date | Organized By | Description | Certificate / Result |
 |---|---:|---|---|---|
-| `**CALICO Fall 2026 – Team Code Warrior** 🏆` | `November 2026` | `Organization Name` | Brief description of the competition and result. | [View Certificate](./Competitions-and-Programming-Contests/certificate.pdf) |
+|**CALICO Fall 2026 – Team Code Warrior** 🏆 | November 2026 | `Organization Name` | Brief description of the competition and result. | [View Certificate](./Competitions-and-Programming-Contests/certificate.pdf) |
 
 ---
 ## 🎓 Certifications & Online Courses
