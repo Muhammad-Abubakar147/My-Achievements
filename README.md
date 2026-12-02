@@ -64,7 +64,7 @@ This section highlights participation and performance in programming contests, h
 
 | Achievement | Date | Organized By | Description | Certificate / Result |
 |---|---:|---|---|---|
-|**CALICO Fall 2026 – Team Code Warrior** 🏆 | November 2026 | `Organization Name` | Brief description of the competition and result. | [View Certificate](./Competitions-and-Programming-Contests/certificate.pdf) |
+|**CALICO Fall 2026 – Team Code Warrior** 🏆 | November 2026 | `University of California, Berkeley (CALICO)` | Participated in an international team programming competition with 2 teammates. Solved 5 problems and secured a score of 436. | [View Certificate](https://www.linkedin.com/feed/update/urn:li:activity:7533532640193277952/) |
 
 ---
 ## 🎓 Certifications & Online Courses
