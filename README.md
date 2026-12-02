@@ -73,7 +73,7 @@ This section includes completed courses, professional certifications, workshops,
 
 | Certification / Course | Date | Issuing Organization | Description | Certificate |
 |---|---:|---|---|---|
-| `Stanford Code in Place X – Python Programming 🐍` | November 2026 | `Organization Name` | Brief description of the skills or topics covered. | [View Certificate](./Certifications-and-Online-Courses/certificate.pdf) |
+| `Stanford Code in Place X – Python Programming 🐍` | November 2026 | Stanford University  | Successfully completed Stanford's introductory Python programming course. Covered programming fundamentals, loops, conditionals, functions, lists, dictionaries, and problem-solving. Developed an E-commerce Website as the final project. | [View Certificate](https://www.linkedin.com/feed/update/urn:li:activity:7529771901406285824/) |
 
 ---
 
