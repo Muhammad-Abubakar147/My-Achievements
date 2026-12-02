@@ -64,7 +64,7 @@ This section highlights participation and performance in programming contests, h
 
 | Achievement | Date | Organized By | Description | Certificate / Result |
 |---|---:|---|---|---|
-|**CALICO Fall 2026 – Team Code Warrior** 🏆 | November 2026 | `University of California, Berkeley (CALICO)` | Participated in an international team programming competition with 2 teammates. Solved 5 problems and secured a score of 436. | [View Certificate](https://www.linkedin.com/feed/update/urn:li:activity:7533532640193277952/) |
+|`CALICO Fall 2026 – Team Code Warrior 🏆` | November 2026 | `University of California, Berkeley (CALICO)` | Participated in an international team programming competition with 2 teammates. Solved 5 problems and secured a score of 436. | [View Certificate](https://www.linkedin.com/feed/update/urn:li:activity:7533532640193277952/) |
 
 ---
 ## 🎓 Certifications & Online Courses
@@ -73,7 +73,7 @@ This section includes completed courses, professional certifications, workshops,
 
 | Certification / Course | Date | Issuing Organization | Description | Certificate |
 |---|---:|---|---|---|
-| `Course or Certification Title` | `Month Year` | `Organization Name` | Brief description of the skills or topics covered. | [View Certificate](./Certifications-and-Online-Courses/certificate.pdf) |
+| `Stanford Code in Place X – Python Programming 🐍` | November 2026 | `Organization Name` | Brief description of the skills or topics covered. | [View Certificate](./Certifications-and-Online-Courses/certificate.pdf) |
 
 ---
 
